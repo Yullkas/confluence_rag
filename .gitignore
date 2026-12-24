@@ -30,7 +30,9 @@ htmlcov/
 *.tmp
 
 # Local data, model weights and raw evaluation runs
-/data/
+/data/*
+!/data/articles.csv
+!/data/chunks.csv
 /models/
 /output/
 *.gguf

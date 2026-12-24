@@ -7,3 +7,6 @@
 *.template text eol=lf
 *.md text eol=lf
 Dockerfile text eol=lf
+# Preserve line breaks and spaces inside the exported Confluence text.
+/data/articles.csv -text
+/data/chunks.csv -text whitespace=-blank-at-eol

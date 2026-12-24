@@ -1,5 +1,22 @@
 # Данные для RAG-бота по статьям Confluence
 
+## Загрузка индекса из CSV
+
+Оба файла выгружены из одного снимка PostgreSQL в UTF-8 с заголовками. [articles.csv](data/articles.csv) содержит 29 статей с исходными URL и параметрами разбиения. [chunks.csv](data/chunks.csv) содержит 199 фрагментов с полным текстом и векторами из 4096 чисел. Поле `chunks.article_id` ссылается на `articles.id`. Обезличивание примера ниже относится только к тексту этого документа.
+
+Выполните команды из корня проекта в PowerShell. Нужны `psql`, новая пустая база `knowledge` и права на создание расширения `vector` и таблиц. Укажите свои параметры подключения через `PGHOST`, `PGPORT` и `PGUSER`. Если база уже заполнена, повторно загружать снимок в неё не нужно.
+
+```powershell
+psql -X -v ON_ERROR_STOP=1 --single-transaction -d knowledge `
+  -f migrations/001_articles_and_chunks.sql `
+  -c "\copy articles (id,title,url,updated_at,chunk_size,chunk_overlap) FROM 'data/articles.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')" `
+  -c "\copy chunks (id,article_id,chunk_index,chunk_text,embedding) FROM 'data/chunks.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')" `
+  -c "SELECT setval(pg_get_serial_sequence('articles','id'), max(id)) FROM articles" `
+  -c "SELECT setval(pg_get_serial_sequence('chunks','id'), max(id)) FROM chunks"
+```
+
+При успешной загрузке появятся `COPY 29` и `COPY 199`. Последние две команды синхронизируют счётчики ID с загруженными строками. Дайте роли приложения права чтения обеих таблиц и [проверьте сервисы](README.md#проверки-состояния).
+
 ## Короткое выступление
 
 В базе знаний 29 статей об ИТ-инфраструктуре. Больше всего материалов посвящено двум темам — эксплуатации операционных систем и управлению учётными записями. В каждой группе по семь статей, но объём разный. Из первой группы получилось 80 фрагментов, из второй — 30. Поэтому при оценке качества полезно смотреть, как бот отвечает по каждой теме.
@@ -199,4 +216,4 @@ Exported on [дата и время]
 - Состав набора из 45 вопросов — локальные файлы `.local/rag-questions.json` и `.local/rag-questions.md`.
 - Набор для сравнения генераторов — `.local/benchmarks/judge49/questions.json`.
 - Настройки поиска и проверка обрезки — `questions.json` и `precheck-summary.md` из локального каталога `.local/benchmarks/rag-settings-1798035347432/`.
-- [Протокол LoRA и сборка выборок](experiments/lora/README.md). В примере приведён только обезличенный текст. Внутренние вопросы и исходные адреса не публикуются.
+- [Протокол LoRA и сборка выборок](experiments/lora/README.md). Внутренние наборы вопросов хранятся отдельно от снимка индекса.

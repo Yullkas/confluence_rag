@@ -1,0 +1,384 @@
+{
+  "positive": 25,
+  "negative": 7,
+  "results": [
+    {
+      "k": 2,
+      "threshold": 0.35,
+      "complete": 18,
+      "hits": 20,
+      "covered": 21,
+      "passages": 48,
+      "negatives_with_context": 4
+    },
+    {
+      "k": 2,
+      "threshold": 0.38,
+      "complete": 19,
+      "hits": 21,
+      "covered": 22,
+      "passages": 54,
+      "negatives_with_context": 5
+    },
+    {
+      "k": 2,
+      "threshold": 0.4,
+      "complete": 20,
+      "hits": 22,
+      "covered": 23,
+      "passages": 55,
+      "negatives_with_context": 5
+    },
+    {
+      "k": 2,
+      "threshold": 0.42,
+      "complete": 21,
+      "hits": 23,
+      "covered": 24,
+      "passages": 57,
+      "negatives_with_context": 5
+    },
+    {
+      "k": 2,
+      "threshold": 0.45,
+      "complete": 21,
+      "hits": 23,
+      "covered": 24,
+      "passages": 61,
+      "negatives_with_context": 6
+    },
+    {
+      "k": 2,
+      "threshold": 0.5,
+      "complete": 21,
+      "hits": 23,
+      "covered": 24,
+      "passages": 63,
+      "negatives_with_context": 7
+    },
+    {
+      "k": 3,
+      "threshold": 0.35,
+      "complete": 19,
+      "hits": 21,
+      "covered": 22,
+      "passages": 63,
+      "negatives_with_context": 4
+    },
+    {
+      "k": 3,
+      "threshold": 0.38,
+      "complete": 20,
+      "hits": 22,
+      "covered": 23,
+      "passages": 72,
+      "negatives_with_context": 5
+    },
+    {
+      "k": 3,
+      "threshold": 0.4,
+      "complete": 21,
+      "hits": 23,
+      "covered": 24,
+      "passages": 74,
+      "negatives_with_context": 5
+    },
+    {
+      "k": 3,
+      "threshold": 0.42,
+      "complete": 22,
+      "hits": 24,
+      "covered": 25,
+      "passages": 79,
+      "negatives_with_context": 5
+    },
+    {
+      "k": 3,
+      "threshold": 0.45,
+      "complete": 22,
+      "hits": 24,
+      "covered": 25,
+      "passages": 87,
+      "negatives_with_context": 6
+    },
+    {
+      "k": 3,
+      "threshold": 0.5,
+      "complete": 22,
+      "hits": 24,
+      "covered": 25,
+      "passages": 94,
+      "negatives_with_context": 7
+    },
+    {
+      "k": 4,
+      "threshold": 0.35,
+      "complete": 21,
+      "hits": 21,
+      "covered": 24,
+      "passages": 73,
+      "negatives_with_context": 4
+    },
+    {
+      "k": 4,
+      "threshold": 0.38,
+      "complete": 22,
+      "hits": 22,
+      "covered": 25,
+      "passages": 88,
+      "negatives_with_context": 5
+    },
+    {
+      "k": 4,
+      "threshold": 0.4,
+      "complete": 23,
+      "hits": 23,
+      "covered": 26,
+      "passages": 91,
+      "negatives_with_context": 5
+    },
+    {
+      "k": 4,
+      "threshold": 0.42,
+      "complete": 24,
+      "hits": 24,
+      "covered": 27,
+      "passages": 97,
+      "negatives_with_context": 5
+    },
+    {
+      "k": 4,
+      "threshold": 0.45,
+      "complete": 24,
+      "hits": 24,
+      "covered": 27,
+      "passages": 109,
+      "negatives_with_context": 6
+    },
+    {
+      "k": 4,
+      "threshold": 0.5,
+      "complete": 24,
+      "hits": 24,
+      "covered": 27,
+      "passages": 123,
+      "negatives_with_context": 7
+    },
+    {
+      "k": 5,
+      "threshold": 0.35,
+      "complete": 21,
+      "hits": 21,
+      "covered": 24,
+      "passages": 81,
+      "negatives_with_context": 4
+    },
+    {
+      "k": 5,
+      "threshold": 0.38,
+      "complete": 22,
+      "hits": 22,
+      "covered": 25,
+      "passages": 99,
+      "negatives_with_context": 5
+    },
+    {
+      "k": 5,
+      "threshold": 0.4,
+      "complete": 23,
+      "hits": 23,
+      "covered": 26,
+      "passages": 103,
+      "negatives_with_context": 5
+    },
+    {
+      "k": 5,
+      "threshold": 0.42,
+      "complete": 24,
+      "hits": 24,
+      "covered": 27,
+      "passages": 113,
+      "negatives_with_context": 5
+    },
+    {
+      "k": 5,
+      "threshold": 0.45,
+      "complete": 24,
+      "hits": 24,
+      "covered": 27,
+      "passages": 130,
+      "negatives_with_context": 6
+    },
+    {
+      "k": 5,
+      "threshold": 0.5,
+      "complete": 24,
+      "hits": 24,
+      "covered": 27,
+      "passages": 151,
+      "negatives_with_context": 7
+    },
+    {
+      "k": 6,
+      "threshold": 0.35,
+      "complete": 21,
+      "hits": 21,
+      "covered": 24,
+      "passages": 84,
+      "negatives_with_context": 4
+    },
+    {
+      "k": 6,
+      "threshold": 0.38,
+      "complete": 22,
+      "hits": 22,
+      "covered": 25,
+      "passages": 109,
+      "negatives_with_context": 5
+    },
+    {
+      "k": 6,
+      "threshold": 0.4,
+      "complete": 23,
+      "hits": 23,
+      "covered": 26,
+      "passages": 114,
+      "negatives_with_context": 5
+    },
+    {
+      "k": 6,
+      "threshold": 0.42,
+      "complete": 24,
+      "hits": 24,
+      "covered": 27,
+      "passages": 128,
+      "negatives_with_context": 5
+    },
+    {
+      "k": 6,
+      "threshold": 0.45,
+      "complete": 24,
+      "hits": 24,
+      "covered": 27,
+      "passages": 147,
+      "negatives_with_context": 6
+    },
+    {
+      "k": 6,
+      "threshold": 0.5,
+      "complete": 24,
+      "hits": 24,
+      "covered": 27,
+      "passages": 176,
+      "negatives_with_context": 7
+    },
+    {
+      "k": 8,
+      "threshold": 0.35,
+      "complete": 21,
+      "hits": 22,
+      "covered": 25,
+      "passages": 89,
+      "negatives_with_context": 4
+    },
+    {
+      "k": 8,
+      "threshold": 0.38,
+      "complete": 22,
+      "hits": 23,
+      "covered": 26,
+      "passages": 120,
+      "negatives_with_context": 5
+    },
+    {
+      "k": 8,
+      "threshold": 0.4,
+      "complete": 23,
+      "hits": 24,
+      "covered": 27,
+      "passages": 130,
+      "negatives_with_context": 5
+    },
+    {
+      "k": 8,
+      "threshold": 0.42,
+      "complete": 24,
+      "hits": 25,
+      "covered": 28,
+      "passages": 149,
+      "negatives_with_context": 5
+    },
+    {
+      "k": 8,
+      "threshold": 0.45,
+      "complete": 24,
+      "hits": 25,
+      "covered": 28,
+      "passages": 179,
+      "negatives_with_context": 6
+    },
+    {
+      "k": 8,
+      "threshold": 0.5,
+      "complete": 24,
+      "hits": 25,
+      "covered": 28,
+      "passages": 223,
+      "negatives_with_context": 7
+    },
+    {
+      "k": 10,
+      "threshold": 0.35,
+      "complete": 22,
+      "hits": 22,
+      "covered": 26,
+      "passages": 92,
+      "negatives_with_context": 4
+    },
+    {
+      "k": 10,
+      "threshold": 0.38,
+      "complete": 23,
+      "hits": 23,
+      "covered": 27,
+      "passages": 125,
+      "negatives_with_context": 5
+    },
+    {
+      "k": 10,
+      "threshold": 0.4,
+      "complete": 24,
+      "hits": 24,
+      "covered": 28,
+      "passages": 138,
+      "negatives_with_context": 5
+    },
+    {
+      "k": 10,
+      "threshold": 0.42,
+      "complete": 25,
+      "hits": 25,
+      "covered": 29,
+      "passages": 161,
+      "negatives_with_context": 5
+    },
+    {
+      "k": 10,
+      "threshold": 0.45,
+      "complete": 25,
+      "hits": 25,
+      "covered": 29,
+      "passages": 204,
+      "negatives_with_context": 6
+    },
+    {
+      "k": 10,
+      "threshold": 0.5,
+      "complete": 25,
+      "hits": 25,
+      "covered": 29,
+      "passages": 267,
+      "negatives_with_context": 7
+    }
+  ]
+}

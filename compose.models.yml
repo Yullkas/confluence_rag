@@ -1,0 +1,66 @@
+# Запускает генераторы для FastAPI на одном GPU. Подключение только через loopback.
+name: confluence-rag-models
+
+x-vllm: &vllm
+  image: vllm/vllm-openai:v0.27.1
+  restart: unless-stopped
+  gpus: all
+  shm_size: 1g
+  environment:
+    HF_HUB_OFFLINE: '1'
+  healthcheck:
+    test: [CMD, python3, -c, "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/health', timeout=2).close()"]
+    interval: 5s
+    timeout: 3s
+    start_period: 120s
+    retries: 12
+
+services:
+  qwen-4b:
+    <<: *vllm
+    ports:
+      - '127.0.0.1:8002:8000'
+    volumes:
+      - '${QWEN_MODELS_DIR:-${HOME}/models}/Qwen3-4B-Instruct-2507-FP8:/model:ro'
+      - '${QWEN_LORA_DIR:-${HOME}/confluence-lora-2507/run/epoch-1}:/adapters/epoch-1:ro'
+      - '${QWEN_LORA_EPOCH3_DIR:-${HOME}/confluence-lora-2507/run/epoch-3}:/adapters/epoch-3:ro'
+      - '${QWEN_LORA_RETRIEVAL_DIR:-${HOME}/confluence-lora-retrieval-2507-v2/run/epoch-1}:/adapters/retrieval-v2:ro'
+    command:
+      - /model
+      - --served-model-name
+      - Qwen/Qwen3-4B-Instruct-2507
+      - Qwen/Qwen3-4B-Instruct-2507-FP8
+      - --enable-lora
+      - --max-loras=3
+      - --max-lora-rank=8
+      - --lora-modules
+      - Qwen3-4B-LoRA-epoch-1=/adapters/epoch-1
+      - Qwen3-4B-LoRA-epoch-3=/adapters/epoch-3
+      - Qwen3-4B-LoRA-retrieval-v2=/adapters/retrieval-v2
+      - --max-model-len=5120
+      - --max-num-seqs=2
+      - --gpu-memory-utilization=0.37
+      - --enforce-eager
+      - --disable-uvicorn-access-log
+
+  qwen-8b:
+    <<: *vllm
+    depends_on:
+      qwen-4b:
+        condition: service_healthy
+    ports:
+      - '127.0.0.1:8003:8000'
+    volumes:
+      - '${QWEN_MODELS_DIR:-${HOME}/models}/Qwen3-8B-FP8:/model:ro'
+    command:
+      - /model
+      - --served-model-name
+      - Qwen/Qwen3-8B-FP8
+      - Qwen/Qwen3-8B
+      - --max-model-len=5120
+      - --max-num-seqs=2
+      - --gpu-memory-utilization=0.57
+      - --enforce-eager
+      - --disable-uvicorn-access-log
+      - --reasoning-parser=qwen3
+      - '--default-chat-template-kwargs={"enable_thinking":false}'

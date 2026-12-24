@@ -1,0 +1,13 @@
+# В контекст сборки входят только приложение и список зависимостей.
+**
+!Dockerfile
+!requirements.lock
+!app/
+app/**
+!app/**/*.py
+!app/web/**/*.html
+!app/web/**/*.js
+!app/web/**/*.css
+**/__pycache__/
+**/.env*
+**/secrets/

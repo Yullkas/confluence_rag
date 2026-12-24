@@ -1,0 +1,150 @@
+{
+  "manifest": {
+    "model": "Qwen3-4B-Instruct-2507",
+    "seed": 2507,
+    "rank": 8,
+    "alpha": 16,
+    "learning_rate": 5e-05,
+    "modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj"
+    ],
+    "epochs": 1,
+    "torch": "2.13.0+cu130",
+    "peft": "0.22.0",
+    "transformers": "5.27.1",
+    "accumulation": 6,
+    "max_new_tokens": 256,
+    "train": 1000,
+    "validation": 72,
+    "prompt_max": 2226,
+    "prompt_mean": 1613.679,
+    "target_max": 156,
+    "target_mean": 34.603,
+    "sha256": {
+      "system.txt": "7a46c14c36a4d473e8c83236a3716ee1c0a5f65015997d515a570b85a7ba5ab9",
+      "history.txt": "808e3dffb4e8957785095c8a577b7d2ba30ed6363d4cfb465a7c31da4de9630d",
+      "train.jsonl": "e257f5427d687e268a46303c50c41d931c4472c446478bac81298f470a5b574c",
+      "validation.jsonl": "8e9afea1948e5523ff7a2edb9d56960bff2989c2375721b067ceb01c75bd4072"
+    },
+    "gpu": "NVIDIA GeForce RTX 4090"
+  },
+  "training": [
+    {
+      "epoch": 1,
+      "train_seconds": 513.92,
+      "train_mib": 8697.1,
+      "lora_delta_l2": 0.1272812783718109,
+      "mean_loss": 0.6117648482322693,
+      "steps": 167,
+      "parameters": 5898240
+    }
+  ],
+  "validation": {
+    "base4": {
+      "n": 72,
+      "passed": 47,
+      "details": 37,
+      "supported": 60,
+      "refusals": 11,
+      "citations": 42,
+      "by_kind": {
+        "negative": {
+          "passed": 11,
+          "n": 12
+        },
+        "hard": {
+          "passed": 6,
+          "n": 12
+        },
+        "multi": {
+          "passed": 12,
+          "n": 12
+        },
+        "numeric": {
+          "passed": 6,
+          "n": 12
+        },
+        "history": {
+          "passed": 0,
+          "n": 12
+        },
+        "single": {
+          "passed": 12,
+          "n": 12
+        }
+      },
+      "seconds": 58.82,
+      "inference_mib": 8450.4,
+      "truncated": 0,
+      "false_refusal": 0
+    },
+    "epoch-1": {
+      "n": 72,
+      "passed": 51,
+      "details": 39,
+      "supported": 60,
+      "refusals": 12,
+      "citations": 60,
+      "by_kind": {
+        "negative": {
+          "passed": 12,
+          "n": 12
+        },
+        "hard": {
+          "passed": 9,
+          "n": 12
+        },
+        "multi": {
+          "passed": 3,
+          "n": 12
+        },
+        "numeric": {
+          "passed": 12,
+          "n": 12
+        },
+        "history": {
+          "passed": 4,
+          "n": 12
+        },
+        "single": {
+          "passed": 11,
+          "n": 12
+        }
+      },
+      "seconds": 38.06,
+      "inference_mib": 8472.9,
+      "truncated": 0,
+      "false_refusal": 0
+    }
+  },
+  "selected": "epoch-1",
+  "paired": {
+    "epoch-1": {
+      "fixed": 17,
+      "introduced": 13
+    }
+  },
+  "adapter_sha256": {
+    "epoch-1": "af5b397ffc90cc4996af2d2e9dd1c2b1e770b25f55ac5ba71819184635d69312"
+  },
+  "contexts": {
+    "4": 814,
+    "3": 60,
+    "2": 74,
+    "1": 52
+  },
+  "with_extra": 970,
+  "categories": {
+    "multi": 250,
+    "negative": 150,
+    "single": 250,
+    "numeric": 150,
+    "hard": 100,
+    "history": 100
+  },
+  "articles": 29,
+  "unique_questions": 960
+}

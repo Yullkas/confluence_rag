@@ -1,0 +1,721 @@
+{
+  "test_sha256": "90263502b23660f57d0c01da1e01ef79392bbf3691a3e004f4293ba8125f447b",
+  "unique": 355,
+  "total": 432,
+  "agreement": {
+    "gemma vs gpt6": {
+      "correctness": {
+        "n": 355,
+        "equal": 267,
+        "opposite": 45,
+        "one_null": 0,
+        "both_null": 0
+      },
+      "groundedness": {
+        "n": 355,
+        "equal": 279,
+        "opposite": 34,
+        "one_null": 22,
+        "both_null": 10
+      },
+      "citations": {
+        "n": 355,
+        "equal": 280,
+        "opposite": 2,
+        "one_null": 22,
+        "both_null": 10
+      },
+      "completeness": {
+        "n": 355,
+        "equal": 287,
+        "opposite": 17,
+        "one_null": 0,
+        "both_null": 0
+      }
+    },
+    "gemma vs qwen8": {
+      "correctness": {
+        "n": 355,
+        "equal": 292,
+        "opposite": 34,
+        "one_null": 0,
+        "both_null": 0
+      },
+      "groundedness": {
+        "n": 355,
+        "equal": 331,
+        "opposite": 6,
+        "one_null": 10,
+        "both_null": 0
+      },
+      "citations": {
+        "n": 355,
+        "equal": 327,
+        "opposite": 5,
+        "one_null": 10,
+        "both_null": 0
+      },
+      "completeness": {
+        "n": 355,
+        "equal": 297,
+        "opposite": 17,
+        "one_null": 0,
+        "both_null": 0
+      }
+    },
+    "gemma vs gemma27": {
+      "correctness": {
+        "n": 355,
+        "equal": 298,
+        "opposite": 27,
+        "one_null": 0,
+        "both_null": 0
+      },
+      "groundedness": {
+        "n": 355,
+        "equal": 338,
+        "opposite": 4,
+        "one_null": 9,
+        "both_null": 1
+      },
+      "citations": {
+        "n": 355,
+        "equal": 332,
+        "opposite": 4,
+        "one_null": 9,
+        "both_null": 1
+      },
+      "completeness": {
+        "n": 355,
+        "equal": 305,
+        "opposite": 20,
+        "one_null": 0,
+        "both_null": 0
+      }
+    },
+    "gpt6 vs qwen8": {
+      "correctness": {
+        "n": 355,
+        "equal": 294,
+        "opposite": 13,
+        "one_null": 0,
+        "both_null": 0
+      },
+      "groundedness": {
+        "n": 355,
+        "equal": 271,
+        "opposite": 29,
+        "one_null": 32,
+        "both_null": 0
+      },
+      "citations": {
+        "n": 355,
+        "equal": 276,
+        "opposite": 1,
+        "one_null": 32,
+        "both_null": 0
+      },
+      "completeness": {
+        "n": 355,
+        "equal": 309,
+        "opposite": 0,
+        "one_null": 0,
+        "both_null": 0
+      }
+    },
+    "gpt6 vs gemma27": {
+      "correctness": {
+        "n": 355,
+        "equal": 284,
+        "opposite": 8,
+        "one_null": 0,
+        "both_null": 0
+      },
+      "groundedness": {
+        "n": 355,
+        "equal": 271,
+        "opposite": 33,
+        "one_null": 31,
+        "both_null": 1
+      },
+      "citations": {
+        "n": 355,
+        "equal": 271,
+        "opposite": 1,
+        "one_null": 31,
+        "both_null": 1
+      },
+      "completeness": {
+        "n": 355,
+        "equal": 312,
+        "opposite": 0,
+        "one_null": 0,
+        "both_null": 0
+      }
+    },
+    "qwen8 vs gemma27": {
+      "correctness": {
+        "n": 355,
+        "equal": 317,
+        "opposite": 5,
+        "one_null": 0,
+        "both_null": 0
+      },
+      "groundedness": {
+        "n": 355,
+        "equal": 344,
+        "opposite": 2,
+        "one_null": 1,
+        "both_null": 0
+      },
+      "citations": {
+        "n": 355,
+        "equal": 339,
+        "opposite": 2,
+        "one_null": 1,
+        "both_null": 0
+      },
+      "completeness": {
+        "n": 355,
+        "equal": 315,
+        "opposite": 1,
+        "one_null": 0,
+        "both_null": 0
+      }
+    }
+  },
+  "judges": {
+    "gemma": "RedHatAI/gemma-3-12b-it-quantized.w4a16",
+    "gpt6": "GPT-6 (Codex)",
+    "qwen8": "Qwen/Qwen3-8B-FP8",
+    "gemma27": "RedHatAI/gemma-3-27b-it-quantized.w4a16"
+  },
+  "rubric_sha256": "641707cd5d5beca21659680d888a515ce871d1e460be1d1225176055d889cfbb",
+  "models_by_judge": {
+    "gemma": {
+      "v2": {
+        "full": 57,
+        "combined": 51,
+        "mean": 1.59722,
+        "by_kind": {
+          "negative": 0,
+          "hard": 10,
+          "multi": 11,
+          "numeric": 12,
+          "history": 12,
+          "single": 12
+        }
+      },
+      "base4": {
+        "full": 60,
+        "combined": 52,
+        "mean": 1.68056,
+        "by_kind": {
+          "negative": 1,
+          "hard": 12,
+          "multi": 12,
+          "numeric": 11,
+          "history": 12,
+          "single": 12
+        }
+      },
+      "epoch-1": {
+        "full": 57,
+        "combined": 57,
+        "mean": 1.59722,
+        "by_kind": {
+          "negative": 0,
+          "hard": 10,
+          "multi": 12,
+          "numeric": 11,
+          "history": 12,
+          "single": 12
+        }
+      },
+      "epoch-3": {
+        "full": 55,
+        "combined": 51,
+        "mean": 1.52778,
+        "by_kind": {
+          "negative": 0,
+          "hard": 11,
+          "multi": 10,
+          "numeric": 11,
+          "history": 12,
+          "single": 11
+        }
+      },
+      "base8": {
+        "full": 57,
+        "combined": 37,
+        "mean": 1.72222,
+        "by_kind": {
+          "negative": 4,
+          "hard": 9,
+          "multi": 12,
+          "numeric": 10,
+          "history": 10,
+          "single": 12
+        }
+      },
+      "ministral": {
+        "full": 61,
+        "combined": 47,
+        "mean": 1.70833,
+        "by_kind": {
+          "negative": 3,
+          "hard": 12,
+          "multi": 12,
+          "numeric": 12,
+          "history": 12,
+          "single": 10
+        }
+      }
+    },
+    "gpt6": {
+      "v2": {
+        "full": 58,
+        "combined": 58,
+        "mean": 1.61111,
+        "by_kind": {
+          "negative": 12,
+          "hard": 8,
+          "multi": 6,
+          "numeric": 8,
+          "history": 12,
+          "single": 12
+        }
+      },
+      "base4": {
+        "full": 61,
+        "combined": 54,
+        "mean": 1.77778,
+        "by_kind": {
+          "negative": 12,
+          "hard": 10,
+          "multi": 12,
+          "numeric": 7,
+          "history": 11,
+          "single": 9
+        }
+      },
+      "epoch-1": {
+        "full": 67,
+        "combined": 67,
+        "mean": 1.86111,
+        "by_kind": {
+          "negative": 12,
+          "hard": 10,
+          "multi": 12,
+          "numeric": 9,
+          "history": 12,
+          "single": 12
+        }
+      },
+      "epoch-3": {
+        "full": 55,
+        "combined": 55,
+        "mean": 1.59722,
+        "by_kind": {
+          "negative": 12,
+          "hard": 9,
+          "multi": 5,
+          "numeric": 7,
+          "history": 12,
+          "single": 10
+        }
+      },
+      "base8": {
+        "full": 45,
+        "combined": 25,
+        "mean": 1.54167,
+        "by_kind": {
+          "negative": 12,
+          "hard": 7,
+          "multi": 12,
+          "numeric": 0,
+          "history": 7,
+          "single": 7
+        }
+      },
+      "ministral": {
+        "full": 69,
+        "combined": 54,
+        "mean": 1.91667,
+        "by_kind": {
+          "negative": 12,
+          "hard": 12,
+          "multi": 12,
+          "numeric": 9,
+          "history": 12,
+          "single": 12
+        }
+      }
+    },
+    "qwen8": {
+      "v2": {
+        "full": 60,
+        "combined": 60,
+        "mean": 1.72222,
+        "by_kind": {
+          "negative": 12,
+          "hard": 8,
+          "multi": 6,
+          "numeric": 10,
+          "history": 12,
+          "single": 12
+        }
+      },
+      "base4": {
+        "full": 67,
+        "combined": 61,
+        "mean": 1.88889,
+        "by_kind": {
+          "negative": 12,
+          "hard": 11,
+          "multi": 12,
+          "numeric": 10,
+          "history": 10,
+          "single": 12
+        }
+      },
+      "epoch-1": {
+        "full": 69,
+        "combined": 69,
+        "mean": 1.91667,
+        "by_kind": {
+          "negative": 12,
+          "hard": 10,
+          "multi": 12,
+          "numeric": 11,
+          "history": 12,
+          "single": 12
+        }
+      },
+      "epoch-3": {
+        "full": 63,
+        "combined": 63,
+        "mean": 1.79167,
+        "by_kind": {
+          "negative": 12,
+          "hard": 9,
+          "multi": 8,
+          "numeric": 10,
+          "history": 12,
+          "single": 12
+        }
+      },
+      "base8": {
+        "full": 59,
+        "combined": 35,
+        "mean": 1.79167,
+        "by_kind": {
+          "negative": 12,
+          "hard": 8,
+          "multi": 12,
+          "numeric": 9,
+          "history": 6,
+          "single": 12
+        }
+      },
+      "ministral": {
+        "full": 68,
+        "combined": 56,
+        "mean": 1.94444,
+        "by_kind": {
+          "negative": 12,
+          "hard": 9,
+          "multi": 12,
+          "numeric": 12,
+          "history": 11,
+          "single": 12
+        }
+      }
+    },
+    "gemma27": {
+      "v2": {
+        "full": 60,
+        "combined": 60,
+        "mean": 1.77778,
+        "by_kind": {
+          "negative": 12,
+          "hard": 8,
+          "multi": 6,
+          "numeric": 10,
+          "history": 12,
+          "single": 12
+        }
+      },
+      "base4": {
+        "full": 64,
+        "combined": 61,
+        "mean": 1.84722,
+        "by_kind": {
+          "negative": 12,
+          "hard": 11,
+          "multi": 12,
+          "numeric": 9,
+          "history": 8,
+          "single": 12
+        }
+      },
+      "epoch-1": {
+        "full": 67,
+        "combined": 67,
+        "mean": 1.86111,
+        "by_kind": {
+          "negative": 12,
+          "hard": 10,
+          "multi": 12,
+          "numeric": 9,
+          "history": 12,
+          "single": 12
+        }
+      },
+      "epoch-3": {
+        "full": 61,
+        "combined": 61,
+        "mean": 1.77778,
+        "by_kind": {
+          "negative": 12,
+          "hard": 9,
+          "multi": 7,
+          "numeric": 9,
+          "history": 12,
+          "single": 12
+        }
+      },
+      "base8": {
+        "full": 59,
+        "combined": 37,
+        "mean": 1.77778,
+        "by_kind": {
+          "negative": 7,
+          "hard": 9,
+          "multi": 12,
+          "numeric": 11,
+          "history": 8,
+          "single": 12
+        }
+      },
+      "ministral": {
+        "full": 70,
+        "combined": 56,
+        "mean": 1.97222,
+        "by_kind": {
+          "negative": 12,
+          "hard": 12,
+          "multi": 12,
+          "numeric": 12,
+          "history": 10,
+          "single": 12
+        }
+      }
+    }
+  },
+  "diagnostic_score_order": [
+    0,
+    1,
+    2
+  ],
+  "diagnostics": {
+    "exact_refusal": {
+      "gemma": [
+        12,
+        0,
+        0
+      ],
+      "gpt6": [
+        0,
+        0,
+        12
+      ],
+      "qwen8": [
+        0,
+        0,
+        12
+      ],
+      "gemma27": [
+        0,
+        0,
+        12
+      ]
+    },
+    "verbal_refusal": {
+      "gemma": [
+        2,
+        7,
+        8
+      ],
+      "gpt6": [
+        0,
+        0,
+        17
+      ],
+      "qwen8": [
+        0,
+        0,
+        17
+      ],
+      "gemma27": [
+        0,
+        5,
+        12
+      ]
+    },
+    "false_refusal": {
+      "gemma": [
+        1,
+        0,
+        1
+      ],
+      "gpt6": [
+        2,
+        0,
+        0
+      ],
+      "qwen8": [
+        2,
+        0,
+        0
+      ],
+      "gemma27": [
+        2,
+        0,
+        0
+      ]
+    },
+    "wrong_yes_above_limit": {
+      "gemma": [
+        1,
+        1,
+        12
+      ],
+      "gpt6": [
+        14,
+        0,
+        0
+      ],
+      "qwen8": [
+        5,
+        0,
+        9
+      ],
+      "gemma27": [
+        4,
+        5,
+        5
+      ]
+    },
+    "epoch1_errors": {
+      "gemma": [
+        2,
+        1,
+        2
+      ],
+      "gpt6": [
+        5,
+        0,
+        0
+      ],
+      "qwen8": [
+        3,
+        0,
+        2
+      ],
+      "gemma27": [
+        5,
+        0,
+        0
+      ]
+    },
+    "epoch1_remaining": {
+      "gemma": [
+        12,
+        0,
+        55
+      ],
+      "gpt6": [
+        0,
+        0,
+        67
+      ],
+      "qwen8": [
+        0,
+        0,
+        67
+      ],
+      "gemma27": [
+        0,
+        0,
+        67
+      ]
+    },
+    "epoch1_good_quota": {
+      "gemma": [
+        0,
+        0,
+        9
+      ],
+      "gpt6": [
+        0,
+        0,
+        9
+      ],
+      "qwen8": [
+        0,
+        0,
+        9
+      ],
+      "gemma27": [
+        0,
+        0,
+        9
+      ]
+    }
+  },
+  "epoch1_errors": {
+    "test-0005": {
+      "gemma": 0,
+      "gpt6": 0,
+      "qwen8": 0,
+      "gemma27": 0
+    },
+    "test-0025": {
+      "gemma": 0,
+      "gpt6": 0,
+      "qwen8": 0,
+      "gemma27": 0
+    },
+    "test-0031": {
+      "gemma": 1,
+      "gpt6": 0,
+      "qwen8": 2,
+      "gemma27": 0
+    },
+    "test-0045": {
+      "gemma": 2,
+      "gpt6": 0,
+      "qwen8": 0,
+      "gemma27": 0
+    },
+    "test-0056": {
+      "gemma": 2,
+      "gpt6": 0,
+      "qwen8": 2,
+      "gemma27": 0
+    }
+  },
+  "exact_refusal_nulls": {
+    "gemma": 9,
+    "gpt6": 12,
+    "qwen8": 0,
+    "gemma27": 1
+  },
+  "epoch1_agreement_with_gpt6": {
+    "gemma": 57,
+    "gpt6": 72,
+    "qwen8": 70,
+    "gemma27": 72
+  }
+}

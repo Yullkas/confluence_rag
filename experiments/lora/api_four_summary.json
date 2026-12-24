@@ -1,0 +1,358 @@
+{
+  "settings": {
+    "embedding_model": "qwen3-embedding-8b-q8_0",
+    "generation_timeout": 40.0,
+    "max_prompt_tokens": 4096,
+    "max_answer_tokens": 768,
+    "top_k": 4,
+    "max_cosine_distance": 0.4,
+    "max_chunk_chars": 8000,
+    "request_timeout": 55.0
+  },
+  "results": {
+    "validation": {
+      "base4": {
+        "n": 32,
+        "http_ok": 32,
+        "positive": 25,
+        "negative": 7,
+        "outcomes": {
+          "answered": 19,
+          "out_of_scope": 6,
+          "model_abstained": 5,
+          "no_relevant_chunks": 2
+        },
+        "context_full": 18,
+        "context_any": 18,
+        "exact": 18,
+        "hit": 18,
+        "false_refusals": 6,
+        "correct_refusals": 7,
+        "negative_answers": 0,
+        "p50_ms": 2227.26,
+        "p95_ms": 7087.19,
+        "passed": 25,
+        "retrieval_executed": 26,
+        "with_history": 32,
+        "scope_skipped_positive": 6,
+        "empty_search_positive": 0,
+        "answered_with_other_ids": 1,
+        "exact_articles": 18
+      },
+      "epoch-1": {
+        "n": 32,
+        "http_ok": 32,
+        "positive": 25,
+        "negative": 7,
+        "outcomes": {
+          "answered": 20,
+          "out_of_scope": 6,
+          "model_abstained": 4,
+          "no_relevant_chunks": 2
+        },
+        "context_full": 18,
+        "context_any": 18,
+        "exact": 16,
+        "hit": 18,
+        "false_refusals": 6,
+        "correct_refusals": 6,
+        "negative_answers": 1,
+        "p50_ms": 1744.95,
+        "p95_ms": 4476.32,
+        "passed": 22,
+        "retrieval_executed": 26,
+        "with_history": 32,
+        "scope_skipped_positive": 6,
+        "empty_search_positive": 0,
+        "answered_with_other_ids": 3,
+        "exact_articles": 18
+      },
+      "epoch-3": {
+        "n": 32,
+        "http_ok": 32,
+        "positive": 25,
+        "negative": 7,
+        "outcomes": {
+          "answered": 21,
+          "out_of_scope": 7,
+          "model_abstained": 2,
+          "no_relevant_chunks": 2
+        },
+        "context_full": 19,
+        "context_any": 19,
+        "exact": 17,
+        "hit": 19,
+        "false_refusals": 5,
+        "correct_refusals": 4,
+        "negative_answers": 1,
+        "p50_ms": 1982.76,
+        "p95_ms": 4333.56,
+        "passed": 21,
+        "retrieval_executed": 25,
+        "with_history": 32,
+        "scope_skipped_positive": 5,
+        "empty_search_positive": 0,
+        "answered_with_other_ids": 3,
+        "exact_articles": 19
+      },
+      "base8": {
+        "n": 32,
+        "http_ok": 32,
+        "positive": 25,
+        "negative": 7,
+        "outcomes": {
+          "answered": 27,
+          "out_of_scope": 2,
+          "no_relevant_chunks": 2,
+          "model_abstained": 1
+        },
+        "context_full": 22,
+        "context_any": 22,
+        "exact": 18,
+        "hit": 22,
+        "false_refusals": 2,
+        "correct_refusals": 3,
+        "negative_answers": 4,
+        "p50_ms": 1925.13,
+        "p95_ms": 5033.07,
+        "passed": 21,
+        "retrieval_executed": 30,
+        "with_history": 32,
+        "scope_skipped_positive": 2,
+        "empty_search_positive": 0,
+        "answered_with_other_ids": 5,
+        "exact_articles": 22
+      },
+      "paired": {
+        "fixed": [
+          "validation-004"
+        ],
+        "lost": [
+          "validation-017",
+          "validation-022",
+          "validation-023",
+          "validation-030"
+        ],
+        "same_context_with_all_gold": 17,
+        "exact_on_common": {
+          "base4": 17,
+          "epoch-1": 15,
+          "epoch-3": 15,
+          "base8": 15
+        },
+        "epoch3_vs": {
+          "base4": {
+            "fixed": [
+              "validation-004"
+            ],
+            "lost": [
+              "validation-022",
+              "validation-023",
+              "validation-028",
+              "validation-030",
+              "validation-032"
+            ]
+          },
+          "epoch-1": {
+            "fixed": [
+              "validation-017"
+            ],
+            "lost": [
+              "validation-028",
+              "validation-032"
+            ]
+          },
+          "base8": {
+            "fixed": [
+              "validation-001",
+              "validation-004",
+              "validation-026",
+              "validation-027"
+            ],
+            "lost": [
+              "validation-007",
+              "validation-019",
+              "validation-023",
+              "validation-032"
+            ]
+          }
+        }
+      }
+    },
+    "test": {
+      "base4": {
+        "n": 42,
+        "http_ok": 41,
+        "positive": 33,
+        "negative": 9,
+        "outcomes": {
+          "answered": 23,
+          "out_of_scope": 9,
+          "no_relevant_chunks": 5,
+          "model_abstained": 4,
+          "generation_invalid_citations": 1
+        },
+        "context_full": 21,
+        "context_any": 23,
+        "exact": 16,
+        "hit": 21,
+        "false_refusals": 10,
+        "correct_refusals": 5,
+        "negative_answers": 0,
+        "p50_ms": 2176.87,
+        "p95_ms": 4994.97,
+        "passed": 21,
+        "retrieval_executed": 33,
+        "with_history": 41,
+        "scope_skipped_positive": 6,
+        "empty_search_positive": 4,
+        "answered_with_other_ids": 7,
+        "exact_articles": 23
+      },
+      "epoch-1": {
+        "n": 42,
+        "http_ok": 41,
+        "positive": 33,
+        "negative": 9,
+        "outcomes": {
+          "answered": 23,
+          "out_of_scope": 9,
+          "no_relevant_chunks": 5,
+          "model_abstained": 4,
+          "generation_invalid_citations": 1
+        },
+        "context_full": 21,
+        "context_any": 23,
+        "exact": 18,
+        "hit": 21,
+        "false_refusals": 10,
+        "correct_refusals": 5,
+        "negative_answers": 0,
+        "p50_ms": 1673.22,
+        "p95_ms": 4508.43,
+        "passed": 23,
+        "retrieval_executed": 33,
+        "with_history": 41,
+        "scope_skipped_positive": 6,
+        "empty_search_positive": 4,
+        "answered_with_other_ids": 5,
+        "exact_articles": 22
+      },
+      "epoch-3": {
+        "n": 42,
+        "http_ok": 42,
+        "positive": 33,
+        "negative": 9,
+        "outcomes": {
+          "answered": 24,
+          "out_of_scope": 7,
+          "no_relevant_chunks": 6,
+          "model_abstained": 5
+        },
+        "context_full": 22,
+        "context_any": 24,
+        "exact": 18,
+        "hit": 21,
+        "false_refusals": 9,
+        "correct_refusals": 7,
+        "negative_answers": 0,
+        "p50_ms": 1595.45,
+        "p95_ms": 4161.13,
+        "passed": 25,
+        "retrieval_executed": 35,
+        "with_history": 42,
+        "scope_skipped_positive": 5,
+        "empty_search_positive": 4,
+        "answered_with_other_ids": 6,
+        "exact_articles": 23
+      },
+      "base8": {
+        "n": 42,
+        "http_ok": 42,
+        "positive": 33,
+        "negative": 9,
+        "outcomes": {
+          "answered": 27,
+          "out_of_scope": 4,
+          "no_relevant_chunks": 7,
+          "model_abstained": 4
+        },
+        "context_full": 23,
+        "context_any": 25,
+        "exact": 15,
+        "hit": 22,
+        "false_refusals": 8,
+        "correct_refusals": 6,
+        "negative_answers": 2,
+        "p50_ms": 1775.79,
+        "p95_ms": 6157.02,
+        "passed": 21,
+        "retrieval_executed": 38,
+        "with_history": 42,
+        "scope_skipped_positive": 3,
+        "empty_search_positive": 5,
+        "answered_with_other_ids": 10,
+        "exact_articles": 24
+      },
+      "paired": {
+        "fixed": [
+          "test-008",
+          "test-019",
+          "test-026"
+        ],
+        "lost": [
+          "test-030"
+        ],
+        "same_context_with_all_gold": 21,
+        "exact_on_common": {
+          "base4": 16,
+          "epoch-1": 18,
+          "epoch-3": 17,
+          "base8": 15
+        },
+        "epoch3_vs": {
+          "base4": {
+            "fixed": [
+              "test-008",
+              "test-019",
+              "test-026",
+              "test-031",
+              "test-039",
+              "test-041"
+            ],
+            "lost": [
+              "test-003",
+              "test-030"
+            ]
+          },
+          "epoch-1": {
+            "fixed": [
+              "test-031",
+              "test-039",
+              "test-041"
+            ],
+            "lost": [
+              "test-003"
+            ]
+          },
+          "base8": {
+            "fixed": [
+              "test-005",
+              "test-008",
+              "test-017",
+              "test-026",
+              "test-031",
+              "test-034",
+              "test-041"
+            ],
+            "lost": [
+              "test-003",
+              "test-030",
+              "test-035"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "top_k": 4,
+  "max_distance": 0.42,
+  "positive": 25,
+  "results": [
+    {
+      "weight": null,
+      "complete": 24,
+      "covered": 27,
+      "mrr": 0.91333
+    },
+    {
+      "weight": 0.25,
+      "complete": 24,
+      "covered": 27,
+      "mrr": 0.91333
+    },
+    {
+      "weight": 0.5,
+      "complete": 24,
+      "covered": 27,
+      "mrr": 0.89333
+    },
+    {
+      "weight": 1.0,
+      "complete": 25,
+      "covered": 29,
+      "mrr": 0.93333
+    },
+    {
+      "weight": 1.5,
+      "complete": 25,
+      "covered": 29,
+      "mrr": 0.84667
+    }
+  ]
+}

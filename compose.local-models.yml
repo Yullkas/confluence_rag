@@ -1,0 +1,10 @@
+# Дополнение к compose.prod.yml, когда compose.models.yml работает на этом же Docker Engine.
+services:
+  api:
+    networks:
+      - models
+
+networks:
+  models:
+    external: true
+    name: confluence-rag-models_default

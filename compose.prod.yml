@@ -1,0 +1,101 @@
+name: confluence-rag-prod
+
+services:
+  nginx:
+    image: nginx:1.30.9-alpine
+    user: "10002:10002"
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_started
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=32m
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    ports:
+      - "${RAG_BIND_IP:-127.0.0.1}:80:8080"
+      - "${RAG_BIND_IP:-127.0.0.1}:443:8443"
+    environment:
+      RAG_HOST: ${RAG_HOST:?Set RAG_HOST to the certificate DNS name}
+      NGINX_ENVSUBST_OUTPUT_DIR: /tmp
+      NGINX_ENVSUBST_FILTER: "^RAG_HOST"
+    volumes:
+      - type: bind
+        source: ./deploy/nginx/nginx.conf.template
+        target: /etc/nginx/templates/nginx.conf.template
+        read_only: true
+        bind:
+          create_host_path: false
+    command: ["nginx", "-c", "/tmp/nginx.conf", "-g", "daemon off;"]
+    secrets: [tls_fullchain, tls_private_key]
+    networks:
+      edge: {}
+      proxy:
+        ipv4_address: ${RAG_PROXY_PREFIX:-172.30.77}.2
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8081/health/live"]
+      interval: 15s
+      timeout: 3s
+      retries: 3
+
+  api:
+    build: .
+    restart: unless-stopped
+    stop_grace_period: 60s
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=32m
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    cpus: 2
+    mem_limit: 1g
+    networks: [proxy, dependencies]
+    env_file: .env.production
+    environment:
+      APP_ENV: production
+      FORWARDED_ALLOW_IPS: ${RAG_PROXY_PREFIX:-172.30.77}.2
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/health/ready', timeout=7).close()"]
+      interval: 15s
+      timeout: 8s
+      start_period: 15s
+      retries: 3
+    secrets:
+      - database_url
+      - chat_api_keys
+      - session_secret
+      - redis_url
+      - embedding_api_key
+      - generation_api_key
+
+networks:
+  edge: {}
+  proxy:
+    internal: true
+    ipam:
+      config:
+        - subnet: ${RAG_PROXY_PREFIX:-172.30.77}.0/24
+          # Динамический адрес API не должен занимать адрес Nginx при первом запуске.
+          ip_range: ${RAG_PROXY_PREFIX:-172.30.77}.128/25
+  dependencies: {}
+
+secrets:
+  tls_fullchain:
+    file: ${RAG_TLS_DIR:-/etc/confluence-rag/tls}/fullchain.pem
+  tls_private_key:
+    file: ${RAG_TLS_DIR:-/etc/confluence-rag/tls}/privkey.pem
+  database_url:
+    file: ${RAG_SECRETS_DIR:-/etc/confluence-rag/secrets}/database_url
+  chat_api_keys:
+    file: ${RAG_SECRETS_DIR:-/etc/confluence-rag/secrets}/chat_api_keys
+  session_secret:
+    file: ${RAG_SECRETS_DIR:-/etc/confluence-rag/secrets}/session_secret
+  redis_url:
+    file: ${RAG_SECRETS_DIR:-/etc/confluence-rag/secrets}/redis_url
+  embedding_api_key:
+    file: ${RAG_SECRETS_DIR:-/etc/confluence-rag/secrets}/embedding_api_key
+  generation_api_key:
+    file: ${RAG_SECRETS_DIR:-/etc/confluence-rag/secrets}/generation_api_key

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#f5f7f3">
+  <title>База знаний · Чат</title>
+  <link rel="stylesheet" href="/assets/chat.css">
+  <script type="module" src="/assets/chat.js"></script>
+</head>
+<body>
+  <div class="workspace">
+    <aside class="sidebar" id="sidebar" aria-label="Диалоги">
+      <div class="brand">
+        <span class="brand-icon"><span class="icon icon-book" aria-hidden="true"></span></span>
+        <div>
+          <strong>База знаний</strong>
+          <span class="brand-caption">Confluence</span>
+        </div>
+      </div>
+
+      <button class="new-chat" id="new-chat" type="button">
+        <span class="icon icon-plus" aria-hidden="true"></span> Новый диалог
+      </button>
+
+      <nav class="dialog-nav" aria-labelledby="dialog-label">
+        <h2 id="dialog-label">Диалоги</h2>
+        <p id="history-status" class="history-status" role="status" hidden></p>
+        <button id="retry-history" class="secondary-button history-retry" type="button" hidden>Повторить загрузку</button>
+        <ul class="dialog-list" id="dialog-list"></ul>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button class="access-button" id="open-access" type="button">
+          <span class="access-icon"><span class="icon icon-key" aria-hidden="true"></span></span>
+          <span><strong>Доступ к API</strong><small id="access-status">Ключ не задан</small></span>
+          <span class="icon icon-chevron" aria-hidden="true"></span>
+        </button>
+      </div>
+    </aside>
+    <button class="sidebar-scrim" id="sidebar-scrim" type="button" aria-label="Скрыть диалоги" tabindex="-1" hidden></button>
+
+    <main class="chat" aria-labelledby="chat-title">
+      <header class="topbar">
+        <button class="icon-button menu-button" id="toggle-sidebar" type="button" aria-label="Показать диалоги" aria-controls="sidebar" aria-expanded="false">
+          <span class="icon icon-menu" aria-hidden="true"></span>
+        </button>
+        <span class="header-icon" aria-hidden="true"><span class="icon icon-dialog"></span></span>
+        <h1 id="chat-title">Новый диалог</h1>
+        <button class="delete-chat" id="delete-chat" type="button" aria-label="Удалить диалог" hidden>Удалить</button>
+      </header>
+
+      <div class="chat-scroll" id="chat-scroll">
+        <div class="welcome content-width" id="welcome">
+          <div class="welcome-icon" aria-hidden="true"><span class="icon icon-book"></span></div>
+          <h2>Что хотите найти?</h2>
+          <p>Задайте вопрос по базе знаний Confluence. В ответе будут ссылки на использованные статьи.</p>
+          <ul class="prompts" aria-label="Примеры вопросов">
+            <li><button type="button">Как оформить отпуск?<span class="prompt-icon" aria-hidden="true"><span class="icon icon-calendar"></span></span><span class="prompt-arrow" aria-hidden="true">↗</span></button></li>
+            <li><button type="button">Как запросить доступ?<span class="prompt-icon" aria-hidden="true"><span class="icon icon-key"></span></span><span class="prompt-arrow" aria-hidden="true">↗</span></button></li>
+            <li><button type="button">Где найти инструкции?<span class="prompt-icon" aria-hidden="true"><span class="icon icon-book"></span></span><span class="prompt-arrow" aria-hidden="true">↗</span></button></li>
+          </ul>
+        </div>
+        <section class="messages content-width" id="messages" aria-label="Сообщения" role="log" hidden></section>
+      </div>
+
+      <div class="composer-area">
+        <form class="composer content-width" id="composer">
+          <p class="composer-error" id="chat-error" role="alert" hidden></p>
+          <div class="composer-field">
+            <textarea id="question" aria-label="Ваш вопрос" aria-describedby="composer-hint question-length" placeholder="Задайте вопрос…" rows="2" required></textarea>
+            <button class="send-button" id="send" type="submit" aria-label="Отправить вопрос" disabled><span aria-hidden="true">↑</span></button>
+          </div>
+          <div class="composer-meta">
+            <span id="composer-hint">Enter — отправить · Shift + Enter — новая строка</span>
+            <span id="question-length" hidden></span>
+          </div>
+        </form>
+      </div>
+    </main>
+  </div>
+
+  <dialog class="access-dialog" id="access-dialog" aria-labelledby="access-title">
+    <form id="access-form" method="dialog">
+      <h2 id="access-title">Доступ к API</h2>
+      <p>Введите API-ключ, чтобы открыть сохранённые диалоги и отправлять вопросы.</p>
+      <label for="api-key">API-ключ</label>
+      <input id="api-key" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" required autofocus>
+      <p id="access-error" role="alert" hidden></p>
+      <div class="dialog-actions">
+        <button id="end-session" class="secondary-button" type="button" hidden>Выйти</button>
+        <button id="cancel-access" class="secondary-button" type="button">Отмена</button>
+        <button id="save-access" class="primary-button" type="submit">Войти</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,1499 @@
+{
+  "test_sha256": "90263502b23660f57d0c01da1e01ef79392bbf3691a3e004f4293ba8125f447b",
+  "judge": "GPT-6 (Codex)",
+  "unique_verdicts": 355,
+  "models": {
+    "v2": {
+      "model": "Qwen3-4B-LoRA-retrieval-v2",
+      "automatic": {
+        "n": 72,
+        "passed": 53,
+        "details": 41,
+        "supported": 60,
+        "refusals": 12,
+        "citations": 51,
+        "by_kind": {
+          "negative": {
+            "passed": 12,
+            "n": 12,
+            "judge_full": 12,
+            "combined": 12
+          },
+          "hard": {
+            "passed": 7,
+            "n": 12,
+            "judge_full": 8,
+            "combined": 8
+          },
+          "multi": {
+            "passed": 6,
+            "n": 12,
+            "judge_full": 6,
+            "combined": 6
+          },
+          "numeric": {
+            "passed": 8,
+            "n": 12,
+            "judge_full": 8,
+            "combined": 8
+          },
+          "history": {
+            "passed": 12,
+            "n": 12,
+            "judge_full": 12,
+            "combined": 12
+          },
+          "single": {
+            "passed": 8,
+            "n": 12,
+            "judge_full": 12,
+            "combined": 12
+          }
+        }
+      },
+      "raw": {
+        "n": 72,
+        "evidence_ok": 63,
+        "citation_error": 9,
+        "unknown": 0,
+        "wrong": 1,
+        "missing": 9,
+        "malformed": 0,
+        "truncated": 0,
+        "negative": 12,
+        "correct_refusal": 12,
+        "unsupported_answer": 0,
+        "false_refusal": 2,
+        "token_f1": 0.41048127254009603
+      },
+      "judge": {
+        "correctness_all": {
+          "n": 72,
+          "full": 58,
+          "mean": 1.61111
+        },
+        "correctness": {
+          "n": 60,
+          "full": 46,
+          "mean": 1.53333
+        },
+        "groundedness": {
+          "n": 58,
+          "full": 46,
+          "mean": 1.58621
+        },
+        "citations": {
+          "n": 58,
+          "full": 46,
+          "mean": 1.75862
+        },
+        "completeness": {
+          "n": 60,
+          "full": 46,
+          "mean": 1.7
+        }
+      },
+      "combined": 58,
+      "latency_ms": {
+        "p50": 1954.59,
+        "p95": 4846.67
+      },
+      "tokens": {
+        "p50": 21,
+        "p95": 57
+      },
+      "quota_correctness": {
+        "<": {
+          "n": 4,
+          "full": 4,
+          "mean": 2
+        },
+        "=": {
+          "n": 4,
+          "full": 4,
+          "mean": 2
+        },
+        ">": {
+          "n": 4,
+          "full": 0,
+          "mean": 0
+        }
+      },
+      "old_correctness": {
+        "n": 72,
+        "full": 57,
+        "mean": 1.59722
+      },
+      "old_quota_over_full": 4
+    },
+    "base4": {
+      "model": "Qwen/Qwen3-4B-Instruct-2507",
+      "automatic": {
+        "n": 72,
+        "passed": 42,
+        "details": 31,
+        "supported": 60,
+        "refusals": 11,
+        "citations": 53,
+        "by_kind": {
+          "negative": {
+            "passed": 11,
+            "n": 12,
+            "judge_full": 12,
+            "combined": 11
+          },
+          "hard": {
+            "passed": 10,
+            "n": 12,
+            "judge_full": 10,
+            "combined": 10
+          },
+          "multi": {
+            "passed": 9,
+            "n": 12,
+            "judge_full": 12,
+            "combined": 12
+          },
+          "numeric": {
+            "passed": 7,
+            "n": 12,
+            "judge_full": 7,
+            "combined": 7
+          },
+          "history": {
+            "passed": 5,
+            "n": 12,
+            "judge_full": 11,
+            "combined": 5
+          },
+          "single": {
+            "passed": 0,
+            "n": 12,
+            "judge_full": 9,
+            "combined": 9
+          }
+        }
+      },
+      "raw": {
+        "n": 72,
+        "evidence_ok": 64,
+        "citation_error": 7,
+        "unknown": 0,
+        "wrong": 7,
+        "missing": 0,
+        "malformed": 0,
+        "truncated": 0,
+        "negative": 12,
+        "correct_refusal": 11,
+        "unsupported_answer": 1,
+        "false_refusal": 0,
+        "token_f1": 0.3527894581931584
+      },
+      "judge": {
+        "correctness_all": {
+          "n": 72,
+          "full": 61,
+          "mean": 1.77778
+        },
+        "correctness": {
+          "n": 60,
+          "full": 49,
+          "mean": 1.73333
+        },
+        "groundedness": {
+          "n": 60,
+          "full": 49,
+          "mean": 1.73333
+        },
+        "citations": {
+          "n": 60,
+          "full": 49,
+          "mean": 1.81667
+        },
+        "completeness": {
+          "n": 60,
+          "full": 52,
+          "mean": 1.86667
+        }
+      },
+      "combined": 54,
+      "latency_ms": {
+        "p50": 2403.1,
+        "p95": 6053.29
+      },
+      "tokens": {
+        "p50": 40,
+        "p95": 102
+      },
+      "quota_correctness": {
+        "<": {
+          "n": 4,
+          "full": 3,
+          "mean": 1.75
+        },
+        "=": {
+          "n": 4,
+          "full": 4,
+          "mean": 2
+        },
+        ">": {
+          "n": 4,
+          "full": 0,
+          "mean": 0
+        }
+      },
+      "old_correctness": {
+        "n": 72,
+        "full": 60,
+        "mean": 1.68056
+      },
+      "old_quota_over_full": 3
+    },
+    "epoch-1": {
+      "model": "Qwen3-4B-LoRA-epoch-1",
+      "automatic": {
+        "n": 72,
+        "passed": 55,
+        "details": 43,
+        "supported": 60,
+        "refusals": 12,
+        "citations": 58,
+        "by_kind": {
+          "negative": {
+            "passed": 12,
+            "n": 12,
+            "judge_full": 12,
+            "combined": 12
+          },
+          "hard": {
+            "passed": 10,
+            "n": 12,
+            "judge_full": 10,
+            "combined": 10
+          },
+          "multi": {
+            "passed": 7,
+            "n": 12,
+            "judge_full": 12,
+            "combined": 12
+          },
+          "numeric": {
+            "passed": 9,
+            "n": 12,
+            "judge_full": 9,
+            "combined": 9
+          },
+          "history": {
+            "passed": 12,
+            "n": 12,
+            "judge_full": 12,
+            "combined": 12
+          },
+          "single": {
+            "passed": 5,
+            "n": 12,
+            "judge_full": 12,
+            "combined": 12
+          }
+        }
+      },
+      "raw": {
+        "n": 72,
+        "evidence_ok": 70,
+        "citation_error": 2,
+        "unknown": 0,
+        "wrong": 1,
+        "missing": 2,
+        "malformed": 0,
+        "truncated": 0,
+        "negative": 12,
+        "correct_refusal": 12,
+        "unsupported_answer": 0,
+        "false_refusal": 1,
+        "token_f1": 0.4169724596613309
+      },
+      "judge": {
+        "correctness_all": {
+          "n": 72,
+          "full": 67,
+          "mean": 1.86111
+        },
+        "correctness": {
+          "n": 60,
+          "full": 55,
+          "mean": 1.83333
+        },
+        "groundedness": {
+          "n": 59,
+          "full": 55,
+          "mean": 1.86441
+        },
+        "citations": {
+          "n": 59,
+          "full": 55,
+          "mean": 1.91525
+        },
+        "completeness": {
+          "n": 60,
+          "full": 55,
+          "mean": 1.88333
+        }
+      },
+      "combined": 67,
+      "latency_ms": {
+        "p50": 1802.43,
+        "p95": 6627.4
+      },
+      "tokens": {
+        "p50": 20,
+        "p95": 77
+      },
+      "quota_correctness": {
+        "<": {
+          "n": 4,
+          "full": 4,
+          "mean": 2
+        },
+        "=": {
+          "n": 4,
+          "full": 4,
+          "mean": 2
+        },
+        ">": {
+          "n": 4,
+          "full": 1,
+          "mean": 0.5
+        }
+      },
+      "old_correctness": {
+        "n": 72,
+        "full": 57,
+        "mean": 1.59722
+      },
+      "old_quota_over_full": 3
+    },
+    "epoch-3": {
+      "model": "Qwen3-4B-LoRA-epoch-3",
+      "automatic": {
+        "n": 72,
+        "passed": 54,
+        "details": 42,
+        "supported": 60,
+        "refusals": 12,
+        "citations": 55,
+        "by_kind": {
+          "negative": {
+            "passed": 12,
+            "n": 12,
+            "judge_full": 12,
+            "combined": 12
+          },
+          "hard": {
+            "passed": 9,
+            "n": 12,
+            "judge_full": 9,
+            "combined": 9
+          },
+          "multi": {
+            "passed": 5,
+            "n": 12,
+            "judge_full": 5,
+            "combined": 5
+          },
+          "numeric": {
+            "passed": 8,
+            "n": 12,
+            "judge_full": 7,
+            "combined": 7
+          },
+          "history": {
+            "passed": 12,
+            "n": 12,
+            "judge_full": 12,
+            "combined": 12
+          },
+          "single": {
+            "passed": 8,
+            "n": 12,
+            "judge_full": 10,
+            "combined": 10
+          }
+        }
+      },
+      "raw": {
+        "n": 72,
+        "evidence_ok": 67,
+        "citation_error": 5,
+        "unknown": 0,
+        "wrong": 0,
+        "missing": 5,
+        "malformed": 0,
+        "truncated": 0,
+        "negative": 12,
+        "correct_refusal": 12,
+        "unsupported_answer": 0,
+        "false_refusal": 2,
+        "token_f1": 0.4527761779271068
+      },
+      "judge": {
+        "correctness_all": {
+          "n": 72,
+          "full": 55,
+          "mean": 1.59722
+        },
+        "correctness": {
+          "n": 60,
+          "full": 43,
+          "mean": 1.51667
+        },
+        "groundedness": {
+          "n": 58,
+          "full": 45,
+          "mean": 1.60345
+        },
+        "citations": {
+          "n": 58,
+          "full": 45,
+          "mean": 1.75862
+        },
+        "completeness": {
+          "n": 60,
+          "full": 44,
+          "mean": 1.68333
+        }
+      },
+      "combined": 55,
+      "latency_ms": {
+        "p50": 1656.6,
+        "p95": 4509.86
+      },
+      "tokens": {
+        "p50": 18,
+        "p95": 51
+      },
+      "quota_correctness": {
+        "<": {
+          "n": 4,
+          "full": 3,
+          "mean": 1.75
+        },
+        "=": {
+          "n": 4,
+          "full": 4,
+          "mean": 2
+        },
+        ">": {
+          "n": 4,
+          "full": 0,
+          "mean": 0.25
+        }
+      },
+      "old_correctness": {
+        "n": 72,
+        "full": 55,
+        "mean": 1.52778
+      },
+      "old_quota_over_full": 3
+    },
+    "base8": {
+      "model": "Qwen/Qwen3-8B-FP8",
+      "automatic": {
+        "n": 72,
+        "passed": 20,
+        "details": 25,
+        "supported": 60,
+        "refusals": 0,
+        "citations": 39,
+        "by_kind": {
+          "negative": {
+            "passed": 0,
+            "n": 12,
+            "judge_full": 12,
+            "combined": 0
+          },
+          "hard": {
+            "passed": 4,
+            "n": 12,
+            "judge_full": 7,
+            "combined": 4
+          },
+          "multi": {
+            "passed": 12,
+            "n": 12,
+            "judge_full": 12,
+            "combined": 12
+          },
+          "numeric": {
+            "passed": 0,
+            "n": 12,
+            "judge_full": 0,
+            "combined": 0
+          },
+          "history": {
+            "passed": 4,
+            "n": 12,
+            "judge_full": 7,
+            "combined": 3
+          },
+          "single": {
+            "passed": 0,
+            "n": 12,
+            "judge_full": 7,
+            "combined": 6
+          }
+        }
+      },
+      "raw": {
+        "n": 72,
+        "evidence_ok": 39,
+        "citation_error": 33,
+        "unknown": 0,
+        "wrong": 33,
+        "missing": 0,
+        "malformed": 0,
+        "truncated": 0,
+        "negative": 12,
+        "correct_refusal": 0,
+        "unsupported_answer": 12,
+        "false_refusal": 0,
+        "token_f1": 0.3280072061349704
+      },
+      "judge": {
+        "correctness_all": {
+          "n": 72,
+          "full": 45,
+          "mean": 1.54167
+        },
+        "correctness": {
+          "n": 60,
+          "full": 33,
+          "mean": 1.45
+        },
+        "groundedness": {
+          "n": 58,
+          "full": 44,
+          "mean": 1.68966
+        },
+        "citations": {
+          "n": 58,
+          "full": 43,
+          "mean": 1.74138
+        },
+        "completeness": {
+          "n": 60,
+          "full": 43,
+          "mean": 1.68333
+        }
+      },
+      "combined": 25,
+      "latency_ms": {
+        "p50": 2624.35,
+        "p95": 5120.98
+      },
+      "tokens": {
+        "p50": 62,
+        "p95": 121
+      },
+      "quota_correctness": {
+        "<": {
+          "n": 4,
+          "full": 0,
+          "mean": 1
+        },
+        "=": {
+          "n": 4,
+          "full": 0,
+          "mean": 1
+        },
+        ">": {
+          "n": 4,
+          "full": 0,
+          "mean": 0.75
+        }
+      },
+      "old_correctness": {
+        "n": 72,
+        "full": 57,
+        "mean": 1.72222
+      },
+      "old_quota_over_full": 3
+    },
+    "ministral": {
+      "model": "mistralai/Ministral-3-8B-Instruct-2512",
+      "automatic": {
+        "n": 72,
+        "passed": 33,
+        "details": 25,
+        "supported": 60,
+        "refusals": 8,
+        "citations": 49,
+        "by_kind": {
+          "negative": {
+            "passed": 8,
+            "n": 12,
+            "judge_full": 12,
+            "combined": 8
+          },
+          "hard": {
+            "passed": 8,
+            "n": 12,
+            "judge_full": 12,
+            "combined": 9
+          },
+          "multi": {
+            "passed": 6,
+            "n": 12,
+            "judge_full": 12,
+            "combined": 12
+          },
+          "numeric": {
+            "passed": 7,
+            "n": 12,
+            "judge_full": 9,
+            "combined": 9
+          },
+          "history": {
+            "passed": 4,
+            "n": 12,
+            "judge_full": 12,
+            "combined": 4
+          },
+          "single": {
+            "passed": 0,
+            "n": 12,
+            "judge_full": 12,
+            "combined": 12
+          }
+        }
+      },
+      "raw": {
+        "n": 72,
+        "evidence_ok": 57,
+        "citation_error": 15,
+        "unknown": 0,
+        "wrong": 15,
+        "missing": 0,
+        "malformed": 0,
+        "truncated": 0,
+        "negative": 12,
+        "correct_refusal": 8,
+        "unsupported_answer": 4,
+        "false_refusal": 0,
+        "token_f1": 0.2982578859790296
+      },
+      "judge": {
+        "correctness_all": {
+          "n": 72,
+          "full": 69,
+          "mean": 1.91667
+        },
+        "correctness": {
+          "n": 60,
+          "full": 57,
+          "mean": 1.9
+        },
+        "groundedness": {
+          "n": 60,
+          "full": 57,
+          "mean": 1.9
+        },
+        "citations": {
+          "n": 60,
+          "full": 57,
+          "mean": 1.95
+        },
+        "completeness": {
+          "n": 60,
+          "full": 57,
+          "mean": 1.95
+        }
+      },
+      "combined": 54,
+      "latency_ms": {
+        "p50": 1808.51,
+        "p95": 2947.35
+      },
+      "tokens": {
+        "p50": 60,
+        "p95": 101
+      },
+      "quota_correctness": {
+        "<": {
+          "n": 4,
+          "full": 3,
+          "mean": 1.5
+        },
+        "=": {
+          "n": 4,
+          "full": 4,
+          "mean": 2
+        },
+        ">": {
+          "n": 4,
+          "full": 2,
+          "mean": 1
+        }
+      },
+      "old_correctness": {
+        "n": 72,
+        "full": 61,
+        "mean": 1.70833
+      },
+      "old_quota_over_full": 4
+    }
+  },
+  "v2_vs": {
+    "base4": {
+      "strict": {
+        "wins": [
+          "test-0009",
+          "test-0013",
+          "test-0017",
+          "test-0022",
+          "test-0023",
+          "test-0027",
+          "test-0028",
+          "test-0033",
+          "test-0034",
+          "test-0037",
+          "test-0043",
+          "test-0046",
+          "test-0047",
+          "test-0049",
+          "test-0053",
+          "test-0055",
+          "test-0065",
+          "test-0066",
+          "test-0071"
+        ],
+        "losses": [
+          "test-0002",
+          "test-0003",
+          "test-0005",
+          "test-0006",
+          "test-0029",
+          "test-0048",
+          "test-0057",
+          "test-0070"
+        ],
+        "ties": 45
+      },
+      "combined": {
+        "wins": [
+          "test-0009",
+          "test-0023",
+          "test-0027",
+          "test-0028",
+          "test-0033",
+          "test-0034",
+          "test-0037",
+          "test-0046",
+          "test-0047",
+          "test-0053",
+          "test-0055",
+          "test-0065",
+          "test-0066"
+        ],
+        "losses": [
+          "test-0002",
+          "test-0003",
+          "test-0005",
+          "test-0006",
+          "test-0008",
+          "test-0020",
+          "test-0029",
+          "test-0057",
+          "test-0070"
+        ],
+        "ties": 50
+      },
+      "correctness": {
+        "wins": [
+          "test-0027",
+          "test-0037",
+          "test-0046",
+          "test-0047",
+          "test-0055",
+          "test-0066"
+        ],
+        "losses": [
+          "test-0002",
+          "test-0003",
+          "test-0005",
+          "test-0006",
+          "test-0008",
+          "test-0020",
+          "test-0029",
+          "test-0057",
+          "test-0070"
+        ],
+        "ties": 57
+      },
+      "evidence": {
+        "wins": [
+          "test-0009",
+          "test-0023",
+          "test-0028",
+          "test-0033",
+          "test-0034",
+          "test-0053",
+          "test-0065"
+        ],
+        "losses": [
+          "test-0002",
+          "test-0005",
+          "test-0006",
+          "test-0008",
+          "test-0020",
+          "test-0029",
+          "test-0057",
+          "test-0070"
+        ],
+        "ties": 57
+      }
+    },
+    "epoch-1": {
+      "strict": {
+        "wins": [
+          "test-0022",
+          "test-0027",
+          "test-0043",
+          "test-0049",
+          "test-0071"
+        ],
+        "losses": [
+          "test-0002",
+          "test-0003",
+          "test-0006",
+          "test-0024",
+          "test-0029",
+          "test-0048",
+          "test-0069"
+        ],
+        "ties": 60
+      },
+      "combined": {
+        "wins": [],
+        "losses": [
+          "test-0002",
+          "test-0003",
+          "test-0006",
+          "test-0008",
+          "test-0020",
+          "test-0024",
+          "test-0029",
+          "test-0057",
+          "test-0070"
+        ],
+        "ties": 63
+      },
+      "correctness": {
+        "wins": [],
+        "losses": [
+          "test-0002",
+          "test-0003",
+          "test-0006",
+          "test-0008",
+          "test-0020",
+          "test-0024",
+          "test-0029",
+          "test-0057",
+          "test-0070"
+        ],
+        "ties": 63
+      },
+      "evidence": {
+        "wins": [],
+        "losses": [
+          "test-0002",
+          "test-0006",
+          "test-0008",
+          "test-0020",
+          "test-0029",
+          "test-0057",
+          "test-0070"
+        ],
+        "ties": 65
+      }
+    },
+    "epoch-3": {
+      "strict": {
+        "wins": [
+          "test-0027",
+          "test-0043",
+          "test-0052"
+        ],
+        "losses": [
+          "test-0005",
+          "test-0019",
+          "test-0048",
+          "test-0069"
+        ],
+        "ties": 65
+      },
+      "combined": {
+        "wins": [
+          "test-0038",
+          "test-0050",
+          "test-0052",
+          "test-0055"
+        ],
+        "losses": [
+          "test-0005"
+        ],
+        "ties": 67
+      },
+      "correctness": {
+        "wins": [
+          "test-0038",
+          "test-0050",
+          "test-0052",
+          "test-0055"
+        ],
+        "losses": [
+          "test-0005",
+          "test-0024"
+        ],
+        "ties": 66
+      },
+      "evidence": {
+        "wins": [],
+        "losses": [
+          "test-0005",
+          "test-0006",
+          "test-0057",
+          "test-0070"
+        ],
+        "ties": 68
+      }
+    },
+    "base8": {
+      "strict": {
+        "wins": [
+          "test-0001",
+          "test-0004",
+          "test-0007",
+          "test-0009",
+          "test-0010",
+          "test-0012",
+          "test-0013",
+          "test-0014",
+          "test-0015",
+          "test-0016",
+          "test-0017",
+          "test-0018",
+          "test-0021",
+          "test-0027",
+          "test-0028",
+          "test-0030",
+          "test-0032",
+          "test-0033",
+          "test-0035",
+          "test-0036",
+          "test-0037",
+          "test-0039",
+          "test-0040",
+          "test-0041",
+          "test-0043",
+          "test-0046",
+          "test-0047",
+          "test-0049",
+          "test-0051",
+          "test-0053",
+          "test-0055",
+          "test-0060",
+          "test-0062",
+          "test-0063",
+          "test-0065",
+          "test-0066",
+          "test-0067",
+          "test-0068",
+          "test-0071",
+          "test-0072"
+        ],
+        "losses": [
+          "test-0006",
+          "test-0008",
+          "test-0020",
+          "test-0029",
+          "test-0048",
+          "test-0057",
+          "test-0070"
+        ],
+        "ties": 25
+      },
+      "combined": {
+        "wins": [
+          "test-0001",
+          "test-0004",
+          "test-0007",
+          "test-0009",
+          "test-0010",
+          "test-0012",
+          "test-0014",
+          "test-0015",
+          "test-0016",
+          "test-0018",
+          "test-0019",
+          "test-0021",
+          "test-0027",
+          "test-0028",
+          "test-0030",
+          "test-0032",
+          "test-0033",
+          "test-0034",
+          "test-0035",
+          "test-0036",
+          "test-0037",
+          "test-0038",
+          "test-0039",
+          "test-0040",
+          "test-0041",
+          "test-0043",
+          "test-0046",
+          "test-0051",
+          "test-0053",
+          "test-0055",
+          "test-0060",
+          "test-0062",
+          "test-0063",
+          "test-0065",
+          "test-0066",
+          "test-0067",
+          "test-0068",
+          "test-0071",
+          "test-0072"
+        ],
+        "losses": [
+          "test-0006",
+          "test-0008",
+          "test-0020",
+          "test-0029",
+          "test-0057",
+          "test-0070"
+        ],
+        "ties": 27
+      },
+      "correctness": {
+        "wins": [
+          "test-0004",
+          "test-0007",
+          "test-0009",
+          "test-0010",
+          "test-0016",
+          "test-0018",
+          "test-0019",
+          "test-0027",
+          "test-0030",
+          "test-0034",
+          "test-0037",
+          "test-0038",
+          "test-0039",
+          "test-0043",
+          "test-0046",
+          "test-0055",
+          "test-0065",
+          "test-0066",
+          "test-0068",
+          "test-0072"
+        ],
+        "losses": [
+          "test-0003",
+          "test-0005",
+          "test-0006",
+          "test-0008",
+          "test-0020",
+          "test-0029",
+          "test-0031",
+          "test-0045",
+          "test-0056",
+          "test-0057",
+          "test-0070"
+        ],
+        "ties": 41
+      },
+      "evidence": {
+        "wins": [
+          "test-0001",
+          "test-0003",
+          "test-0004",
+          "test-0007",
+          "test-0012",
+          "test-0014",
+          "test-0015",
+          "test-0019",
+          "test-0021",
+          "test-0024",
+          "test-0027",
+          "test-0028",
+          "test-0032",
+          "test-0033",
+          "test-0035",
+          "test-0036",
+          "test-0040",
+          "test-0041",
+          "test-0043",
+          "test-0046",
+          "test-0051",
+          "test-0053",
+          "test-0055",
+          "test-0060",
+          "test-0062",
+          "test-0063",
+          "test-0066",
+          "test-0067",
+          "test-0071",
+          "test-0072"
+        ],
+        "losses": [
+          "test-0006",
+          "test-0008",
+          "test-0020",
+          "test-0029",
+          "test-0057",
+          "test-0070"
+        ],
+        "ties": 36
+      }
+    },
+    "ministral": {
+      "strict": {
+        "wins": [
+          "test-0004",
+          "test-0011",
+          "test-0012",
+          "test-0013",
+          "test-0016",
+          "test-0017",
+          "test-0022",
+          "test-0023",
+          "test-0026",
+          "test-0027",
+          "test-0032",
+          "test-0033",
+          "test-0034",
+          "test-0037",
+          "test-0043",
+          "test-0044",
+          "test-0047",
+          "test-0049",
+          "test-0052",
+          "test-0053",
+          "test-0054",
+          "test-0058",
+          "test-0059",
+          "test-0063",
+          "test-0065",
+          "test-0066",
+          "test-0067",
+          "test-0071",
+          "test-0072"
+        ],
+        "losses": [
+          "test-0002",
+          "test-0005",
+          "test-0006",
+          "test-0008",
+          "test-0020",
+          "test-0029",
+          "test-0048",
+          "test-0057",
+          "test-0070"
+        ],
+        "ties": 34
+      },
+      "combined": {
+        "wins": [
+          "test-0004",
+          "test-0011",
+          "test-0012",
+          "test-0016",
+          "test-0023",
+          "test-0032",
+          "test-0033",
+          "test-0034",
+          "test-0053",
+          "test-0059",
+          "test-0063",
+          "test-0065",
+          "test-0066",
+          "test-0067",
+          "test-0072"
+        ],
+        "losses": [
+          "test-0002",
+          "test-0003",
+          "test-0005",
+          "test-0006",
+          "test-0008",
+          "test-0020",
+          "test-0029",
+          "test-0031",
+          "test-0045",
+          "test-0057",
+          "test-0070"
+        ],
+        "ties": 46
+      },
+      "correctness": {
+        "wins": [
+          "test-0016"
+        ],
+        "losses": [
+          "test-0002",
+          "test-0003",
+          "test-0005",
+          "test-0006",
+          "test-0008",
+          "test-0020",
+          "test-0025",
+          "test-0029",
+          "test-0031",
+          "test-0045",
+          "test-0057",
+          "test-0070"
+        ],
+        "ties": 59
+      },
+      "evidence": {
+        "wins": [
+          "test-0004",
+          "test-0011",
+          "test-0012",
+          "test-0023",
+          "test-0032",
+          "test-0033",
+          "test-0034",
+          "test-0053",
+          "test-0059",
+          "test-0063",
+          "test-0065",
+          "test-0066",
+          "test-0067",
+          "test-0072"
+        ],
+        "losses": [
+          "test-0002",
+          "test-0005",
+          "test-0006",
+          "test-0008",
+          "test-0020",
+          "test-0029",
+          "test-0057",
+          "test-0070"
+        ],
+        "ties": 50
+      }
+    }
+  },
+  "repeat_chat": {
+    "v2": {
+      "n": 29,
+      "http_ok": 29,
+      "positive": 13,
+      "negative": 16,
+      "outcomes": {
+        "answered": 11,
+        "model_abstained": 10,
+        "no_relevant_chunks": 6,
+        "out_of_scope": 2
+      },
+      "context_full": 8,
+      "context_any": 10,
+      "exact": 6,
+      "hit": 10,
+      "false_refusals": 3,
+      "correct_refusals": 14,
+      "negative_answers": 1,
+      "p50_ms": 862.97,
+      "p95_ms": 4617.95,
+      "passed": 20,
+      "changed_context": 0,
+      "changed_outcome": 0
+    },
+    "base4": {
+      "n": 29,
+      "http_ok": 29,
+      "positive": 13,
+      "negative": 16,
+      "outcomes": {
+        "answered": 10,
+        "model_abstained": 11,
+        "no_relevant_chunks": 6,
+        "out_of_scope": 2
+      },
+      "context_full": 8,
+      "context_any": 10,
+      "exact": 6,
+      "hit": 10,
+      "false_refusals": 3,
+      "correct_refusals": 15,
+      "negative_answers": 0,
+      "p50_ms": 693.18,
+      "p95_ms": 5518.93,
+      "passed": 21,
+      "changed_context": 0,
+      "changed_outcome": 0
+    }
+  },
+  "prior_hybrid_29": {
+    "base4": {
+      "n": 29,
+      "passed": 21,
+      "exact": 6,
+      "refusals": 15,
+      "errors": 0,
+      "full_context": 8
+    },
+    "epoch-1": {
+      "n": 29,
+      "passed": 19,
+      "exact": 4,
+      "refusals": 15,
+      "errors": 0,
+      "full_context": 8
+    },
+    "epoch-3": {
+      "n": 29,
+      "passed": 19,
+      "exact": 4,
+      "refusals": 15,
+      "errors": 0,
+      "full_context": 8
+    },
+    "base8": {
+      "n": 29,
+      "passed": 10,
+      "exact": 3,
+      "refusals": 7,
+      "errors": 2,
+      "full_context": 6
+    },
+    "v2": {
+      "n": 29,
+      "passed": 20,
+      "exact": 6,
+      "refusals": 14,
+      "errors": 0,
+      "full_context": 8
+    }
+  },
+  "rubric_sha256": "641707cd5d5beca21659680d888a515ce871d1e460be1d1225176055d889cfbb",
+  "deployment_sha256": {
+    "v2": "af5b397ffc90cc4996af2d2e9dd1c2b1e770b25f55ac5ba71819184635d69312",
+    "epoch-1": "c5a63598ed8d89a713cceab0c5406f866600459bb402ad3e0fb98e49d7e58395",
+    "epoch-3": "e92da9c81d4d18fe76260f693e978eb22d85a335680387433ed847ebaf44f9c3"
+  },
+  "judge_method": "In-session review of grouped candidates in Codex. Model names hidden during scoring. Some examples seen earlier. No external API.",
+  "verdict_file": "final72_gpt6.json",
+  "prior_summary": "final72_gemma_summary.json",
+  "review_sha256": "1737899b3a175b6f52f4a46d1a73949b536380bcc9cecf61d484ab0cbd5299bd",
+  "previous_audit": {
+    "v2": {
+      "semantic_full": 58,
+      "incorrect_or_incomplete": [
+        "test-0002",
+        "test-0003",
+        "test-0005",
+        "test-0006",
+        "test-0008",
+        "test-0020",
+        "test-0024",
+        "test-0025",
+        "test-0029",
+        "test-0031",
+        "test-0045",
+        "test-0056",
+        "test-0057",
+        "test-0070"
+      ],
+      "semantic_with_exact": 58,
+      "missed_by_lexical": [
+        "test-0019",
+        "test-0038",
+        "test-0048",
+        "test-0050",
+        "test-0069"
+      ],
+      "different_from_gemma": [
+        "test-0001",
+        "test-0002",
+        "test-0003",
+        "test-0006",
+        "test-0008",
+        "test-0012",
+        "test-0015",
+        "test-0021",
+        "test-0024",
+        "test-0028",
+        "test-0029",
+        "test-0031",
+        "test-0032",
+        "test-0040",
+        "test-0041",
+        "test-0045",
+        "test-0051",
+        "test-0056",
+        "test-0057",
+        "test-0060",
+        "test-0063",
+        "test-0067",
+        "test-0070"
+      ]
+    },
+    "base4": {
+      "semantic_full": 61,
+      "incorrect_or_incomplete": [
+        "test-0024",
+        "test-0025",
+        "test-0027",
+        "test-0031",
+        "test-0037",
+        "test-0045",
+        "test-0046",
+        "test-0047",
+        "test-0055",
+        "test-0056",
+        "test-0066"
+      ],
+      "semantic_with_exact": 54,
+      "missed_by_lexical": [
+        "test-0008",
+        "test-0013",
+        "test-0017",
+        "test-0019",
+        "test-0020",
+        "test-0022",
+        "test-0038",
+        "test-0043",
+        "test-0049",
+        "test-0050",
+        "test-0069",
+        "test-0071"
+      ],
+      "different_from_gemma": [
+        "test-0001",
+        "test-0012",
+        "test-0015",
+        "test-0021",
+        "test-0024",
+        "test-0025",
+        "test-0027",
+        "test-0032",
+        "test-0037",
+        "test-0040",
+        "test-0041",
+        "test-0045",
+        "test-0046",
+        "test-0047",
+        "test-0051",
+        "test-0055",
+        "test-0056",
+        "test-0060",
+        "test-0063",
+        "test-0066",
+        "test-0067"
+      ]
+    }
+  }
+}
